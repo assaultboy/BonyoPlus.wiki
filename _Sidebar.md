@@ -1,1 +1,4 @@
-[Spectator](Spectator)
+[Home](Home)  
+  
+**Feature Documentation**  
++ [Spectator](Spectator)
