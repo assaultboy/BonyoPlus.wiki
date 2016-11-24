@@ -16,7 +16,7 @@ The locker is a crate located in the play area. It is used to store personal gea
 It's a long running joke within USEC. It is a misheard callout from the RHS Russian Units when saying "поня" (Pronounced Ponya) which means "Copy that". As to how it came to refer to this game mode. Nobody remembers.
 
 
-###If figured out a cheat/glitch...
+###I figured out a cheat/glitch...
 If it involves being admin or using Zeus, stop. This game mode was not designed to withstand cheaters. We operate on an honesty policy and anyone found using such powers to cheat will be blacklisted from the game mode. However if it is able to be done freely in game without admin or Zeus, let me know, I would love any help in testing and refining Bonyo+.
 
 
