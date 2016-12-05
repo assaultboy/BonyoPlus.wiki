@@ -8,4 +8,4 @@ Other Roles offer more active 'perks', these typically require you to use the co
 ##Role List
 
 ###Master Builder
-This role is used to help centralize building. The master builder has the ability to modify already placed fortifications. This role also has access to more fortifications from the shop such as storage containers, lights, and prefabs bunkers.
+This role is used to help centralize building. The master builder has the ability to modify already placed fortifications (Including deletion). This role also has access to more fortifications from the shop such as storage containers, lights, and prefabs bunkers.
